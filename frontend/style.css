@@ -1,0 +1,227 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #2b2e63, #0f1224);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* APP CARD */
+.app {
+  width: 420px;
+  height: 92vh;
+  background: white;
+  border-radius: 22px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0,0,0,.25);
+}
+
+/* HEADER */
+header {
+  background: #6a5cff;
+  color: white;
+  text-align: center;
+  padding: 18px;
+}
+
+header h1 {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+header p {
+  font-size: 13px;
+  margin-top: 4px;
+  opacity: .9;
+}
+
+#logoutBtn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 14px;
+  border: none;
+  background: #ff4f5b;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* AUTH */
+.auth-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth-box input,
+.auth-box button {
+  width: 85%;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+}
+
+#googleLogin {
+  background: #4285f4;
+  color: white;
+  border: none;
+  font-weight: 700;
+}
+
+#emailLogin {
+  background: #7b6ef6;
+  color: white;
+  border: none;
+  font-weight: 700;
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  background: #f7f7ff;
+}
+
+.tabs button {
+  flex: 1;
+  border-radius: 12px;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  background: #ecebff;
+  font-weight: 600;
+}
+
+.tabs button.active {
+  background: #6a5cff;
+  color: white;
+}
+
+/* DASHBOARD */
+#dashboardWrapper {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.mood-box {
+  padding: 14px;
+  background: #f5f5ff;
+}
+
+.moods {
+  display: flex;
+  gap: 10px;
+}
+
+.moods button {
+  font-size: 24px;
+  padding: 10px;
+  border-radius: 14px;
+  border: none;
+  background: white;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0,0,0,.1);
+}
+.dashboard {
+  padding: 12px;
+  height: 260px;        /* 🔥 REQUIRED */
+}
+
+#moodChart {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* CHAT */
+.chat-area {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.msg {
+  padding: 12px 14px;
+  border-radius: 16px;
+  margin-bottom: 8px;
+  max-width: 80%;
+  font-size: 14px;
+}
+
+.bot-msg {
+  background: #f1eeff;
+  align-self: flex-start;
+}
+
+.user-msg {
+  background: #6a5cff;
+  color: white;
+  align-self: flex-end;
+}
+
+/* INPUT */
+footer {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  border-top: 1px solid #eee;
+}
+
+footer input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 14px;
+  border: 1px solid #ccc;
+}
+
+footer button {
+  background: #6a5cff;
+  color: white;
+  border-radius: 14px;
+  border: none;
+  padding: 10px 16px;
+}
+
+/* CLEAR / UNDO */
+.chat-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 8px;
+}
+
+.danger-btn {
+  background: #ff4f5b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 14px;
+}
+
+.undo-btn {
+  background: #6a5cff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 14px;
+}
+
+.hidden {
+  display: none !important;
+}
